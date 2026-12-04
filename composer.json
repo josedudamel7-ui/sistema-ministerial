@@ -1,0 +1,13 @@
+{
+    "name": "sistema/informes-ministeriales",
+    "description": "Sistema de Informes Ministeriales",
+    "type": "project",
+    "require": {
+        "php": ">=8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
