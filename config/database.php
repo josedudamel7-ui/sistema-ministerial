@@ -1,10 +1,10 @@
 <?php
 
-$host = '127.0.0.1';
-$puerto = '3306';
+$host = 'cedar.cloud.layerbase.dev';
+$puerto = '31081';
 $usuario = 'root';
-$password = '';
-$baseDatos = 'bd_informes_ministeriales';
+$password = 'xWQfzJ2SB1pA4lhKn4ei2GD0';
+$baseDatos = 'dudamel2';
 
 try {
 
