@@ -9,9 +9,9 @@ $baseDatos = 'dudamel2';
 try {
 
     $conexion = new PDO(
-        "mysql:host=$host;port=$puerto;dbname=$baseDatos;charset=utf8mb4",
-        $usuario,
-        $password,
+        "mysql:host=$cedar.cloud.layerbase.dev;port=$31081;dbname=$dudamel2;charset=utf8mb4",
+        $dudamel2,
+        $xWQfzJ2SB1pA4lhKn4ei2GD0,
         [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
